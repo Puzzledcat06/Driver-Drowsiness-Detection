@@ -1,0 +1,12 @@
+tensorflow>=2.10.0
+numpy
+pandas
+matplotlib
+seaborn
+scikit-learn
+pyyaml
+opencv-python
+notebook<7
+tqdm
+Pillow
+streamlit

@@ -1,0 +1,35 @@
+# Driver Drowsiness Detection Project Configuration
+
+project:
+  name: "Driver Drowsiness Detection"
+  seed: 42
+
+data:
+  raw_dir: "data/raw"
+  processed_dir: "data/processed"
+  train_dir: "data/train"
+  val_dir: "data/val"
+  test_dir: "data/test"
+  image_size: [224, 224]
+  batch_size: 32
+  split_ratio: [0.70, 0.15, 0.15]
+  classes:
+    - "Closed"
+    - "Open"
+    - "no_yawn"
+    - "yawn"
+
+model:
+  custom_cnn_path: "models/custom_cnn.h5"
+  mobilenet_path: "models/mobilenetv2.h5"
+  epochs: 20
+  learning_rate: 0.001
+  fine_tune_lr: 0.0001
+  fine_tune_layers: 20
+
+fusion:
+  alert_mapping:
+    0: "Alert"   # Open, no_yawn
+    1: "Mild"    # yawn
+    2: "Severe"  # Closed
+  window_size: 60 # frames for sliding window

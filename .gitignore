@@ -1,0 +1,21 @@
+# Environments
+venv/
+.env
+
+# Python caching
+__pycache__/
+*.pyc
+
+# Data
+data/raw/
+data/processed/
+data/train/
+data/val/
+data/test/
+
+# Large Model Weights (Usually kept out of Git)
+models/*.h5
+
+# OS specific
+.DS_Store
+Thumbs.db
